@@ -16,6 +16,15 @@ const routes = [
     component: () =>
       import(/* webpackChunkName: "about" */ "../views/AboutView.vue"),
   },
+  {
+    path: "/pwa-info",
+    name: "pwa-info",
+    // route level code-splitting
+    // this generates a separate chunk (pwa-info.[hash].js) for this route
+    // which is lazy-loaded when the route is visited.
+    component: () =>
+      import(/* webpackChunkName: "pwa-info" */ "../views/PwaInfoView.vue"),
+  },
 ];
 
 const router = createRouter({
